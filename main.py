@@ -6,6 +6,11 @@ sesame oil first, Sapporo-style, so it turns nutty instead of
 raw and salty. Noodles: fresh, 90 seconds. Toppings: soy-
 marinated jammy egg, scallions, sweet corn, chili crisp.
 Trick: butter melted in last, never cooked.
+
+Cook's notes: warm the bowl first so the butter stays liquid,
+drain the noodles hard so the broth is not diluted, and taste
+for salt only after the miso and butter are both in — each
+one seasons the bowl again.
 """
 
 import os
