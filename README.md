@@ -13,4 +13,9 @@ The trick is twofold and Sapporo-born: fry the miso dark before it
 meets the broth so it turns nutty and caramelised, then melt butter
 in last, off the heat, so it stays glossy instead of greasy.
 
+Notes: the egg is soy-marinated after its 6½ minutes so the white
+seasons without overcooking the yolk; sweet corn is the Sapporo
+counterpoint to the dark miso; chili crisp goes on top, not in the
+broth, so its crunch survives to the last spoonful.
+
 Run: `python3 main.py`
